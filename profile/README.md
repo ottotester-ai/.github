@@ -1,6 +1,6 @@
 # OttoTester
 
-OttoTester helps teams write and keep up end-to-end tests for web apps. Its agents suggest tests based on your requirements, draft them as ordinary Playwright scripts, and help repair them when the app changes. OttoTester audits its own work and continually learns your app to improve the quality of its tests. You review what it writes, and the tests are yours to keep. It runs on your own computer with AI models from the supplier you choose: bring your own key, or use OttoCloud
+OttoTester helps teams write and keep up end-to-end tests for web apps. Its agents suggest tests based on your requirements, draft them as ordinary Playwright scripts, and help repair them when the app changes. OttoTester audits its own work and continually learns your app to improve the quality of its tests. You review what it writes, and the tests are yours to keep. It runs on your own computer with AI models from the supplier you choose: bring your own key, or use OttoCloud.
 
 Install (needs Docker). On Mac or Linux:
 

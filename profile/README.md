@@ -1,18 +1,13 @@
 # OttoTester
 
-OttoTester helps teams write and keep up end-to-end tests for web apps. Its agents suggest tests based on your requirements, draft them as ordinary Playwright scripts, and help repair them when the app changes. OttoTester audits its own work and continually learns your app to improve the quality of its tests. You review what it writes, and the tests are yours to keep. It runs on your own computer with AI models from the supplier you choose: bring your own key, or use OttoCloud.
+OttoTester's AI agents explore your web app, write end-to-end tests for it as ordinary Playwright files, run them, and fix them when the app changes. The tests are yours to read, keep and run without OttoTester. It runs on your own computer or servers, with AI models from the supplier you choose.
 
-Install (needs Docker). On Mac or Linux:
+OttoTester is source available under the Business Source License, free for individuals and small companies.
 
-```bash
-curl -fsSL https://docs.ottotester.ai/install.sh | bash
-```
-
-On Windows, in PowerShell: `irm https://docs.ottotester.ai/install.ps1 | iex`
-
+- Install and your first test: [README](https://github.com/ottotester-ai/ottotester#install)
 - Docs: [docs.ottotester.ai](https://docs.ottotester.ai)
 - Code: [ottotester-ai/ottotester](https://github.com/ottotester-ai/ottotester)
-- License: Business Source License, free for individuals and small companies ([summary](https://docs.ottotester.ai/license/))
+- License: [summary](https://docs.ottotester.ai/license/)
 
 ## Help us build it
 

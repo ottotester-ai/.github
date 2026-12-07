@@ -1,6 +1,6 @@
 # OttoTester
 
-OttoTester's AI agents explore your web app, write end-to-end tests for it as ordinary Playwright files, run them, and fix them when the app changes. The tests are yours to read, keep and run without OttoTester. It runs on your own computer or servers, with AI models from the supplier you choose.
+OttoTester's AI agents explore your web app, write end-to-end tests for it as ordinary Playwright files, run them, and fix them when the app changes. The tests are yours to read, change and export. It runs on your own computer or servers, with AI models from the supplier you choose.
 
 OttoTester is source available under the Business Source License, free for individuals and small companies.
 
